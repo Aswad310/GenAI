@@ -1,0 +1,8 @@
+# Virtual environment
+gen_ai_venv/
+
+# IDE config
+.idea/
+
+# Environment variables
+.env
